@@ -1,0 +1,149 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: #eef2f7;
+}
+
+/* NAVBAR MODERNO CENTRADO */
+.navbar {
+  background: #1e293b;
+  color: white;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* BOTONES CENTRO */
+.nav-center {
+  display: flex;
+  gap: 15px;
+}
+
+/* DERECHA (usuario + logout) */
+.nav-right {
+  position: absolute;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* USUARIO */
+.user {
+  background: #334155;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* BOTONES GENERALES */
+button {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* BOTONES */
+.btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.btn:hover {
+  background: #2563eb;
+}
+
+.btn-danger {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #dc2626;
+}
+
+.btn-edit {
+  background: #22c55e;
+  color: white;
+}
+
+.btn-edit:hover {
+  background: #16a34a;
+}
+
+/* TITULO */
+h1 {
+  text-align: center;
+}
+
+/* FORM */
+form {
+  max-width: 400px;
+  margin: 20px auto;
+  display: grid;
+  gap: 10px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* CARDS */
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  padding: 20px;
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin: 0;
+}
+
+/* ESTADO */
+.estado {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-top: 5px;
+}
+
+.activo {
+  background: #22c55e;
+  color: white;
+}
+
+.inactivo {
+  background: #ef4444;
+  color: white;
+}
+
+/* BUSCADOR */
+.buscador {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.buscador input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
